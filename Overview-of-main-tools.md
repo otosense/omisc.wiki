@@ -35,6 +35,13 @@ Based on py2store.
 # Deployment tools
 
 ## oui
+Reusable UI components for JavaScript with Python interfaces
+
+For example:
+[multi_time_vis](https://github.com/otosense/oui/blob/master/oui/multi_time_vis/README.md)
+[splatters](https://github.com/otosense/oui/tree/master/oui/splatter)
+
+[more info](https://github.com/otosense/oui)
 
 
 ## py2http
