@@ -31,6 +31,11 @@ Based on py2store.
 [more info](https://github.com/otosense/haggle)
 
 
+## stream2py
+Bring data streams to python, with ease.
+
+[more info](https://i2mint.github.io/stream2py/index.html)
+
 
 # Deployment tools
 
@@ -63,14 +68,6 @@ http2py, but for... JS instead of python.
 
 [more info](https://github.com/i2mint/http2js/blob/master/README.md)
 
-
-## stream2py
-Bring data streams to python, with ease.
-
-[more info](https://i2mint.github.io/stream2py/index.html)
-
-py2api: https://github.com/i2mint/py2api/blob/master/README.md
-Original 
 
 
 # A selection of fun (or useful) projects that use the above. 
