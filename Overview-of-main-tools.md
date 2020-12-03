@@ -1,5 +1,9 @@
-All python tools mentioned below are registered with pypi under the same name, so are `pip installable` 
-(just do a `pip install PKGNAME` for the PKGNAME you want to try out!)
+All python tools mentioned below are registered with pypi under the same name, so are 
+"pip installable", meaning you just need to do a 
+```
+pip install PKGNAME
+```
+for the `PKGNAME` you want to try out!)
 
 # Data tools
 
