@@ -40,6 +40,10 @@ Bring data streams to python, with ease.
 
 [more info](https://i2mint.github.io/stream2py/index.html)
 
+## taped
+Python's serene audio accessor. Builds on stream2py, specializing to audio streams.
+
+[more info](https://github.com/otosense/taped)
 
 # Deployment tools
 
