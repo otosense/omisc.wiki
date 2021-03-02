@@ -39,12 +39,12 @@ Bring data streams to python, with ease.
 
 [more info](https://i2mint.github.io/stream2py/index.html)
 
-## Creek
+## creek
 Simple streams facade.
 
 [more info](https://github.com/i2mint/creek)
 
-## Pyckup
+## pyckup
 Grab data simply and define protocols for others to do the same.
 
 [more info](https://github.com/i2mint/pyckup)
