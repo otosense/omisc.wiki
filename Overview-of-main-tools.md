@@ -34,11 +34,21 @@ Based on py2store.
 
 [more info](https://github.com/otosense/haggle)
 
-
 ## stream2py
 Bring data streams to python, with ease.
 
 [more info](https://i2mint.github.io/stream2py/index.html)
+
+## Creek
+Simple streams facade.
+
+[more info](https://github.com/i2mint/creek)
+
+## Pyckup
+Grab data simply and define protocols for others to do the same.
+
+[more info](https://github.com/i2mint/pyckup)
+
 
 ## taped
 Python's serene audio accessor. Builds on stream2py, specializing to audio streams.
