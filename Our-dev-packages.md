@@ -92,3 +92,7 @@ Non-audio data generation for testing [more info](https://github.com/otosense/fo
 ## tested
 Utils for testing [more info](https://github.com/i2mint/tested)
 
+## linkup
+Making mappings (e.g. dict) operable [more info](https://github.com/otosense/linkup)
+
+
