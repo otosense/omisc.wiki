@@ -90,5 +90,5 @@ Audio generation for testing [more info](https://github.com/otosense/hum)
 Non-audio data generation for testing [more info](https://github.com/otosense/forged)
 
 ## tested
-Utils for testing [more info](https://github.com/otosense/tested)
+Utils for testing [more info](https://github.com/i2mint/tested)
 
