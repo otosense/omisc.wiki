@@ -28,6 +28,10 @@ py2store for mongoDB [more info](https://github.com/i2mint/mongodol)
 ### hear
 py2store for audio [more info](https://github.com/otosense/hear)
 
+### Other dols
+
+Checking [i2mint](https://github.com/i2mint) and search for "dol".
+There's plenty more dols for different backends (s3, sql, redis, dropbox, arango, etc.)
 
 ## lined
 Nibble utils to build pipelines.
@@ -49,16 +53,18 @@ Python's serene audio accessor. Builds on stream2py, specializing to audio strea
 
 [more info](https://github.com/otosense/taped)
 
-# UI
+# UI and viz
 
 ## oui
-Reusable UI components for JavaScript with Python interfaces
+Reusable UI components for JavaScript with Python interfaces [more info](https://github.com/otosense/oui)
 
 For example:
 [multi_time_vis](https://github.com/otosense/oui/blob/master/oui/multi_time_vis/README.md)
 [splatters](https://github.com/otosense/oui/tree/master/oui/splatter)
 
-[more info](https://github.com/otosense/oui)
+## oplot
+
+Plotting tools for audio ML [more info](https://github.com/otosense/oplot)
 
 # Deployment tools
 
@@ -81,7 +87,13 @@ http2py, but for... JS instead of python.
 
 [more info](https://github.com/i2mint/http2js/blob/master/README.md)
 
-# Etc
+## wads
+Project setup and packaging [more info](https://github.com/i2mint/wads)
+
+## epythet
+Documentation tools [more info](https://github.com/i2mint/epythet)
+
+# Testing
 
 ## hum
 Audio generation for testing [more info](https://github.com/otosense/hum)
@@ -92,7 +104,24 @@ Non-audio data generation for testing [more info](https://github.com/otosense/fo
 ## tested
 Utils for testing [more info](https://github.com/i2mint/tested)
 
+# Etc
+
+## i2
+Builtin utils for i2i meta programming [more info](https://github.com/i2mint/epythet)
+
 ## linkup
 Making mappings (e.g. dict) operable [more info](https://github.com/otosense/linkup)
+
+## atypes
+Abstractions for signal machine learning [more info](https://github.com/otosense/atypes)
+
+## isee
+CI tools [more info](https://github.com/i2mint/isee)
+
+## umpyre
+Code analysis and quality metrics [more info](https://github.com/i2mint/umpyre)
+
+## py2json
+Json serialization tools [more info](https://github.com/i2mint/py2json)
 
 
